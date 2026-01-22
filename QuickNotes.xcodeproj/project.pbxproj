@@ -1,0 +1,68 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+		1E1234567890ABCD = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = QuickNotesApp.swift;
+			sourceTree = "<group>";
+		};
+		1E1234567890ABCE = {
+			isa = PBXGroup;
+			children = (
+				1E1234567890ABCD,
+			);
+			path = QuickNotes;
+			sourceTree = "<group>";
+		};
+		1E1234567890ABCF = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1E1234567890ABD2;
+			buildPhases = (
+				1E1234567890ABD0,
+				1E1234567890ABD1,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = QuickNotes;
+			productName = QuickNotes;
+			productReference = 1E1234567890ABD3;
+			productType = "com.apple.product-type.application";
+		};
+		1E1234567890ABD0 = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1E1234567890ABD1 = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1E1234567890ABD2 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1E1234567890ABD3 = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.application;
+			includeInIndex = 0;
+			path = QuickNotes.app;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+	};
+	rootObject = 1E1234567890ABD4;
+}
